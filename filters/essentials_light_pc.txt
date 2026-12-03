@@ -2032,7 +2032,7 @@ zdnet.com##p strong:has-text(/^Also/):upward(p)
 ! Source: https://raw.githubusercontent.com/DandelionSprout/adfilt/master/LegitimateURLShortener.txt
 ! Upstream project/licence: https://github.com/DandelionSprout/adfilt/blob/master/LICENSE.md
 ! Upstream Title: ➗ Actually Legitimate URL Shortener Tool
-! Upstream Version: 25November2026v1
+! Upstream Version: 01December2026v4
 ! Upstream Expires: 12 hours
 ! Upstream Description: In a world dominated by bitLy, adfLy, and several thousand other malware cover-up tools, this list reduces the length of URLs in a much more legitimate and transparent manner. Essentially, it automatically removes unnecessary ?/& values from the URLs, making them easier to copy from the URL bar and pasting elsewhere as links. Enjoy.
 ! Upstream Homepage: https://github.com/DandelionSprout/adfilt/discussions/163
@@ -3411,7 +3411,7 @@ $doc,removeparam=cid,domain=8days.sg|abcnews.go.com|adguard.com|adshares.net|ae.
 ! https://www•amazon•com/s?k=disney+fairies&ref=nb_sb_noss_2 (27/11/2020)
 ! (https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-488495)
 ! https://github.com/AdguardTeam/AdguardFilters/commit/4ac959b7ffdcc75698a8c608fb8a3d243f2741fa
-$removeparam=ref,doc,domain=404media.co|abebooks.com|accounts.binance.com|adobe.com|airplanes.live|akuankka.fi|albiononline.com|altcustoms.com|app.blockfi.com|arvopaperi.fi|audible.*|baidu.com|bestbuy.com|bing.com|bitlox.com|bitwarden.com|blinkforhome.com|blogit.fi|bookdepository.com|brave.com|browserstack.com|business.twitter.com|buzzfeed.com|buzzfeednews.com|bybit.com|catch.com.au|cmjornal.pt|codehs.com|comixology.*|coop.no|cloud.community.metrolinx.com|daily.dev|datafa.st|deal.no|dell.com|depot.dev|digidip.net|domains.ch|droix.net|eodhistoricaldata.com|eset.com|etsy.com|ettoday.net|eventbrite.*|emsisoft.com|expo.io|facebook.*|facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion|fairphone.com|fig.io|foreca.*|freebies.indiegala.com|gallery.so|geeksforgeeks.org|github.io|goodreads.com|greenhouse.io|hintaopas.fi|hintaseuranta.fi|hs.fi|idenati.com|ikea.com|iltapulu.fi|imdb.com|is.fi|jasonsavard.com|kauppalehti.fi|kesaduuni.org|kickstarter.com|ku.fi|lex.page|mastermind.ac|mediuutiset.fi|megapornfreehd.com|medal.tv|merrell.com|mikrobitti.fi|motouutiset.fi|nebula.tv|oikotie.fi|omataloyhtio.fi|openspeedtest.com|paralino.com|proton.me|protonvpn.com|puutarha.net|rakentaja.fi|record.pt|reddit.com|reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion|remppatori.fi|rephrasy.ai|resourify.com|sahkovertailu.fi|sanoma.fi|scandinavianphoto.fi|schibsted.fi|semrush.com|shein.com|shodan.io|shopping.google.*|sketch.com|spiegel.de|sportskeeda.com|snapchat.com|storyhouseegmont.fi|student.com|suomi24.fi|talouselama.fi|target.com|tekniikkatalous.fi|telsu.fi|thedailybeast.com|theregister.com|thestack.technology|tivi.fi|t.ly|tokenmetrics.com|twitch.tv|udemy.com|uusisuomi.fi|umami.is|vultr.com|webhallen.no|woot.com|wormhole.app|yle.fi|zappos.com|zulily.com|emag.ro|account.microsoft.com|tierlist.com|lastampa.it|repubblica.it|ilsecoloxix.it|gelocal.it|limesonline.com|huffingtonpost.*|hcaptcha.com|hola.org|walmarthealth.phoxbook.ca|weather.com|zeroapply.co
+$removeparam=ref,doc,domain=404media.co|abebooks.com|accounts.binance.com|adobe.com|airplanes.live|akuankka.fi|albiononline.com|altcustoms.com|app.blockfi.com|arvopaperi.fi|audible.*|baidu.com|bestbuy.com|bing.com|bitlox.com|bitwarden.com|blinkforhome.com|blogit.fi|bookdepository.com|brave.com|browserstack.com|business.twitter.com|buzzfeed.com|buzzfeednews.com|bybit.com|catch.com.au|cmjornal.pt|codehs.com|comixology.*|coop.no|cloud.community.metrolinx.com|daily.dev|datafa.st|deal.no|dell.com|depot.dev|digidip.net|domains.ch|droix.net|eodhistoricaldata.com|eset.com|etsy.com|ettoday.net|eventbrite.*|emsisoft.com|expo.io|facebook.*|facebookwkhpilnemxj7asaniu7vnjjbiltxjqhye3mhbshg7kx5tfyd.onion|fairphone.com|fig.io|foreca.*|freebies.indiegala.com|gallery.so|geeksforgeeks.org|github.io|goodreads.com|greenhouse.io|hintaopas.fi|hintaseuranta.fi|hs.fi|idenati.com|ikea.com|iltapulu.fi|imdb.com|is.fi|jasonsavard.com|kauppalehti.fi|kesaduuni.org|kickstarter.com|ku.fi|lex.page|mastermind.ac|mediuutiset.fi|megapornfreehd.com|medal.tv|merrell.com|mikrobitti.fi|motouutiset.fi|nebula.tv|oikotie.fi|omataloyhtio.fi|openspeedtest.com|paralino.com|proton.me|protonvpn.com|puutarha.net|rakentaja.fi|record.pt|reddit.com|reddittorjg6rue252oqsxryoxengawnmo46qy4kyii5wtqnwfj4ooad.onion|remppatori.fi|rephrasy.ai|resourify.com|sahkovertailu.fi|sanoma.fi|scandinavianphoto.fi|schibsted.fi|semrush.com|shein.com|shodan.io|shopping.google.*|sketch.com|spiegel.de|sportskeeda.com|snapchat.com|storyhouseegmont.fi|student.com|suomi24.fi|talouselama.fi|target.com|tekniikkatalous.fi|telsu.fi|thedailybeast.com|theregister.com|thestack.technology|thehub.ca|tivi.fi|t.ly|tokenmetrics.com|twitch.tv|udemy.com|uusisuomi.fi|umami.is|vultr.com|webhallen.no|woot.com|wormhole.app|yle.fi|zappos.com|zulily.com|emag.ro|account.microsoft.com|tierlist.com|lastampa.it|repubblica.it|ilsecoloxix.it|gelocal.it|limesonline.com|huffingtonpost.*|hcaptcha.com|hola.org|walmarthealth.phoxbook.ca|weather.com|zeroapply.co
 ! https://www•comixology•com/Scooby-Doo-1997-2010/comics-series/353?irgwc=1&tid=IR-affiliate-10451&clickid=VsxVfPSSvxyOWNfwUx0Mo38MUkiXwRwR0xWjW40 (01/03/2021)
 ! (e.g. mirroredTO, tunnistautuminen•suomi•fi)
 $removeparam=tid,domain=clickbank.net|comixology.*|gap.com|gapcanada.ca|mintmobile.com|nhl.com|zulily.com|blu-ray.com
@@ -5543,7 +5543,7 @@ $doc,removeparam=wp_source,domain=ac24.cz|ambcrypto.com|glispa.com|whitepages.co
 ||espn.$removeparam=appsrc,doc
 ||espn.$removeparam=RuleNumber,doc
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-6097514
-||deepl.com^$doc,removeparam=cta
+$doc,removeparam=cta,domain=deepl.com|virginatlantic.com
 ||deepl.com/pro$removeparam=pdf
 ! https://gitlab.com/ClearURLs/rules/-/issues/276
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-6130028
@@ -6475,8 +6475,8 @@ $doc,removeparam=lr_input,domain=investopedia.com|people.inc
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-19302144
 ||entire.com^$doc,removeparam=redirected_from
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-19429873
-||oldphoneworks.com^$doc,removeparam=_su_rec
-||oldphoneworks.com^$doc,removeparam=_su_rec_id
+$doc,removeparam=_su_rec,domain=joinmastodon.org|oldphoneworks.com
+$doc,removeparam=_su_rec_id,domain=joinmastodon.org|oldphoneworks.com
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-19468398
 ||amazon.com^$doc,removeparam=btn_ref
 ! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-19467841
@@ -6487,6 +6487,8 @@ $doc,removeparam=lr_input,domain=investopedia.com|people.inc
 ||wealthsimple.com^$doc,removeparam=ajs_aid
 ! https://democrats.org/icymi-dnc-launches-new-factpost-digital-accounts-economic-messaging-to-take-on-trumps-billionaire-cabinet-as-confirmation-hearings-kick-off/?ref=liberalcurrents.com
 ref=liberalcurrents.com$doc,removeparam=ref
+! https://github.com/DandelionSprout/adfilt/discussions/163#discussioncomment-19954981
+||thehub.ca^$doc,removeparam=hubcta
 !#if !env_mobile
 ! 🖥️ ——— Entries mostly dedicated to maximising image sizes (thus poorly suited for phones) ——— 🖥️ !
 ! https://sproutsluckycorner•files•wordpress•com/2019/12/ring-fit-adventure-smoothies-1•png?w=600 (Shows the actual raw image instead of a promotion page; 25/11/2020)
@@ -21764,8 +21766,8 @@ $all,ipaddress=199.168.185.4
 ! Upstream Title: The malicious website blocklist
 ! Upstream Homepage: https://github.com/iam-py-test/my_filters_001
 ! Upstream Expires: 1 day
-! Last updated: 2026-11-30
-! Upstream Version: 20261130.1
+! Last updated: 2026-12-01
+! Upstream Version: 20261201.1
 ! Upstream Description: This list aims to protect against scams, phishing, malware, some stalkerware, and potentially unwanted programs (PUPs). It includes a version of vxvault.net's list, modified by me to work in adblockers.
 ! Issues url: https://github.com/iam-py-test/my_filters_001/issues
 ! GitLab issues url (not checked as often): https://gitlab.com/iam-py-test/my_filters_001/-/issues
@@ -29810,6 +29812,10 @@ utm_source=PWNgames$document,domain=opera.com
 ||rbxtips2026-v7.blogspot.com^$all
 ||rbxtips2026-v49.blogspot.com^$all
 ||rbxtips2026-*.blogspot.com^$document
+! https://www.snopes.com/fact-check/fake-alzheimers-cures-celeb-endorsements/
+||healthnewser.com^$document
+||onhealthdigest.com^$document
+||myvapocepthealth.online^$document
 ! ---- PUPs ----
 ! https://virustotal.com/gui/url/c7e3137c4baaad64dcbbafd1938f581f264944fa1e2c1aa1ebcff77ed2959082/links
 ! https://virustotal.com/gui/url/a15311f27a16908dfa87b8ce6cf0302d8c8260f32ce7171845fc73bd4d9769d2/detection
@@ -31554,11 +31560,12 @@ play.google.com##div.mpg5gc.ImZGtf:has-text(/PC Protect/i):has-text(/Protected.n
 ! Upstream Description: VXVault's latest 100 links compiled into a filterlist. All credit to VXVault for finding these urls
 ! Script last updated: 3/10/2023
 ! Upstream Expires: 1 day
-! Last updated: 30/11/2026
+! Last updated: 01/12/2026
 ! Upstream Homepage: https://github.com/iam-py-test/vxvault_filter
 ! Data from http://vxvault.net/URL_List.php. All credit to VXVault for finding these URLs
 ! VX Vault last 100 Links
-! Mon, 30 Nov 2026 01:53:06 +0000
+! Tue, 01 Dec 2026 09:20:08 +0000
+||2.27.61.69/liper.exe^$all
 ||2.27.61.69/ogg.exe^$all
 ||95.155.151.113/d/xd.arm^$all
 ||github.com/muhammadzidane632/Hopeless/raw/refs/heads/main/hopeless_v4.exe^$all
@@ -31659,7 +31666,6 @@ play.google.com##div.mpg5gc.ImZGtf:has-text(/PC Protect/i):has-text(/Protected.n
 ||github.com/clipaCHEAT/chaaa/raw/refs/heads/main/Built.exe^$all
 ||github.com/Abdulah345/pizdaporc/raw/refs/heads/main/XClient.exe^$all
 ||newvideo.link/temp/xnsjjxja.exe^$all
-||185.215.113.16/off/def.exe^$all
 ! End included source: https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/special_lists/mirrored/vxvault_filter.txt
 ! include ThioJoe's YouTube spam list
 ! Begin included source: https://raw.githubusercontent.com/iam-py-test/my_filters_001/main/special_lists/mirrored/thiojoe_yt_lists.txt
@@ -33072,9 +33078,9 @@ $removeparam=pp,domain=youtube.com|youtu.be
 ! ===== Fanboy Cookie Monster =====
 ! Source: https://fanboy.co.nz/fanboy-cookiemonster.txt
 ! Upstream project/licence: https://creativecommons.org/licenses/by/3.0/
-! Upstream Checksum: YKrbpmzeDvwnxto7JnNKFA
+! Upstream Checksum: buSgwxv2VEvGUVyL+YlbVA
 ! Upstream Title: Easylist Cookie List
-! Upstream Last modified: 2026-11-30 21:35 UTC
+! Upstream Last modified: 2026-12-03 04:00 UTC
 ! Upstream Expires: 9 days (update frequency)
 ! License: http://creativecommons.org/licenses/by/3.0/
 ! Please report any unblocked content or problems by email or in our forums
@@ -33531,6 +33537,7 @@ $removeparam=pp,domain=youtube.com|youtu.be
 ! .bottom-0.right-0
 !! .bottom-0.relative
 !! .bottom-0.fixed
+1password.com,70mai.com,99app.com,aberrant.io,aci.dev,actievandedag.nl,adaptlypost.com,adspower.com,adspower.net,aksam.com.tr,androidide.com,animalpolitico.com,anjunadeep.com,aplikuj.pl,app.daily.dev,archestra.ai,archive.ics.uci.edu,auf1.info,auf1.tv,auroracloud.dev,ausbildung-in-der-it.de,autodiiler.ee,avemaria.edu,avislease.sk,back4app.com,ballonvaartcentrumvanmanen.nl,bbcrewind.co.uk,bcfc.com,bellevue-hamburg.de,bestsellers.hu,betterhome.com,betway.com.gh,bigcommerce.com,biggerthanallofus.com,biljardihuolto.fi,blickers.com,blog.appsignal.com,blomus.com,bookiply.com,boords.com,bouncecheck.email,bri.co.id,britishrenewables.com,bsbfashion.com,bulldogjob.com,bulldogjob.pl,business.x.com,canal1.com.co,canaries.co.uk,carzone.co.il,chat.inceptionlabs.ai,chipcitycookies.com,clickz.com,clipfarm.watch,clubmed.co.nz,clubmed.co.uk,clubmed.com.ar,clubmed.com.mx,clubmed.ru,clubmed.se,clubmed.us,codeanlabs.com,codeclimate.com,combokit.net,confi.com.vc,count.co,crosshairhub.com,cryptomaan.eu,curator.io,curiositystream.com,czepeku.com,delio.com.pl,dhakapost.com,discords.com,ditjesendatjes.nl,divvydiary.com,doctorweb.id,drank.nl,drweb-av.de,drweb-av.es,drweb-av.it,drweb-av.pl,drweb.by,drweb.cn,drweb.co.jp,drweb.com,drweb.fr,drweb.kz,drweb.ru,drweb.uz,easyswitch.co.il,elclasificado.com,elo7.com.br,eluniverso.com,elvah.de,emergency.wa.gov.au,emiratespost.ae,epic.com,epochtimes.se,espres.so,euroncap.com,everifin.com,eversafe.id.telus.com,evolutionary-insights.com,faceiqlabs.com,fakings.com,fanzo.com,femometer.com,fetch.ai,financestrategists.com,findaport.com,fireani.me,first-law.com,flakehub.com,fluxaiimagegenerator.com,focus-entmt.com,food52.com,form3.tech,fvd.nl,garbanzo.io,gauss.hr,glasp.co,glideapps.com,goafricaonline.com,goflink.com,greenmatch.co.uk,ground.news,gurusup.com,haproxy.com,hendy.co.uk,hrt.hr,icecat.biz,ideo.com,idprotect.trendmicro.com,inewi.pl,institute.global,institutoaocp.org.br,interdiscount.ch,invezz.com,iotworldtoday.com,ipon.hu,issf-sports.org,jdoodle.com,jimejinak.cz,jobicon.pracuj.pl,jobyaviation.com,kanobu.ru,keeb-finder.com,klipy.com,kode.diy,kyero.com,licenseglobal.com,liverpool.com.mx,lorde.co.nz,lounges.tv,luqee.net,madlifes.com,majorfood.com,makeship.com,mashiach-tech-build.com,matkakeisari.fi,mclarenstore.com,medimagazin.com.tr,mein-apothekenmanager.de,meyka.com,mintegral.com,mitec.net,mod.gov.ua,moises.ai,mybricklog.com,mynrma.com.au,nanobananas.ai,nationalprivacytest.org,nbg.gov.ge,nedicom.ru,newschecker.in,nigged.com,nis2vision.eu,nitronationworldtour.com,npistanbul.com,ntv.com.tr,numerologist.com,oberlo.com,oko.press,oldspitalfieldsmarket.com,onsk.no,opening-hours.today,parqet.com,payplus.co.il,penger.no,peoplematters.in,pepeporn.com,peppagame.com,perille.fi,pimax.com,podsqueeze.com,pornermates.com,postgrespro.ru,precysil.com,prettylittlething.com,pricempire.com,prime-bulk.com,procrosshairs.com,productpine.com,prographers.com,propello.bike,propelmusic.co.nz,publicsquare.com,puma.com,pump.fun,qogita.com,qr.nspk.ru,quartoideal.com,qwertee.com,qwickbirr.com,ranzijn.nl,raport.pse.pl,redcross.ee,regiojet.at,regiojet.com,regiojet.de,regiojet.hu,regiojet.pl,regiojet.sk,regiojet.ua,regiojethotels.at,regiojethotels.com,remarkable.com,runmercury.com,runtimewire.com,selfstock.com,shakuro.com,shopflavcity.com,sistic.com.sg,sitecore.com,skinsrestorer.net,skrtica.hr,skyfi.com,skynet.ru,sleep.me,slimsaas.com,smarticket.co.il,smartthingsfind.samsung.com,snoop.app,soniox.com,splav.ru,spletnik.ru,spotlighttheatres.com,ssrchat.com,standwithcrypto.org,startuphub.ai,stopkillingtheinternet.com,store.ligonier.org,store.playsum.live,streamawards.de,streamusk.com,stylesandpartners.com,suchef.co.il,summitward.com,surnamedb.com,symphony.is,synapse.patsnap.com,tekninen.fi,telescoped.com,teltonika-gps.com,teltonika-networks.com,tempgbox.net,temporal.io,thehappytoolbox.com,thewinner.co.il,threatlandscape.io,tierschutzverein-muenchen.de,tina.io,tinybird.co,trixit.cz,truthsocial.com,tweetyai.com,twitchcon.com,uc.pt,unikriviera.com.br,unox.com,vantilburgonline.nl,vaultcinemas.co.uk,vegetology.com,veryfront.com,voyageai.com,wcareviews.com,wizzair.com,wyylde.com,yunexpress.com,zehut.org.il,zubi.swiss##.bottom-0.fixed
 !! .bottom-2
 !! .bottom-6
 !! .bottom-5
