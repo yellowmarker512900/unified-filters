@@ -6603,8 +6603,8 @@ buffalonews.com##+js(set, lee_trkLinkSrc, noopFunc)
 ! Issues: https://github.com/hagezi/dns-blocklists/issues
 ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 ! Upstream Expires: 1 day
-! Upstream Last modified: 30 Nov 2026 23:18 UTC
-! Upstream Version: 2026.1130.2318.57
+! Upstream Last modified: 04 Dec 2026 22:05 UTC
+! Upstream Version: 2026.1204.2205.37
 ! Syntax: uBlock
 ! Number of latin TLDs: 295 - punycode TLDs: 151
 !
@@ -6764,7 +6764,7 @@ buffalonews.com##+js(set, lee_trkLinkSrc, noopFunc)
 ||loan^$doc
 ||loans^$doc
 ||locker^$doc
-||lol^$doc,domain=~adsb.lol|~ags.lol|~animevietsub.lol|~browser.lol|~dankmemer.lol|~fmhy.lol|~guns.lol|~hubcloud.lol|~io.lol|~kizuki.lol|~lemy.lol|~library.lol|~mainos.lol|~nexdrive.lol|~nos.lol|~noted.lol|~objection.lol|~omg.lol|~paste.lol|~proven.lol|~sibellavia.lol|~slopmop.lol|~social.lol|~status.lol|~techaro.lol|~vcloud.lol|~weblog.lol|~wpp.lol
+||lol^$doc,domain=~adsb.lol|~ags.lol|~animevietsub.lol|~browser.lol|~dankmemer.lol|~fmhy.lol|~guns.lol|~hubcloud.lol|~io.lol|~lemy.lol|~library.lol|~mainos.lol|~nexdrive.lol|~nos.lol|~noted.lol|~objection.lol|~omg.lol|~paste.lol|~proven.lol|~sibellavia.lol|~slopmop.lol|~social.lol|~status.lol|~techaro.lol|~vcloud.lol|~weblog.lol|~wpp.lol
 ||london^$doc,domain=~football.london
 ||love^$doc
 ||ltd^$doc,domain=~digitalize.ltd|~homebrew.ltd|~picsee.ltd|~swizzin.ltd
@@ -6894,7 +6894,7 @@ buffalonews.com##+js(set, lee_trkLinkSrc, noopFunc)
 ||win^$doc,domain=~activated.win|~communities.win|~debloat.win|~gametoolkit.win|~ios-countdown.win|~patriots.win|~realdeals.win|~vaultcord.win
 ||wine^$doc,domain=~nostr.wine
 ||work^$doc,domain=~doesmycode.work|~elphago.work|~frame.work|~funtuan.work|~koding.work|~mirror.work|~schueller.work|~spiegel.work|~starlightnet.work
-||world^$doc,domain=~betterme.world|~bevisioneers.world|~bk.world|~boo.world|~calckey.world|~camhub.world|~edgecdn.world|~heated.world|~ift.world|~juice.world|~lemmings.world|~lemmy.world|~mastodon.world|~maxwellcat.world|~meming.world|~mnetplus.world|~mnr.world|~shitposter.world|~tokki.world|~unidays.world|~userstyles.world|~welocal.world|~wetdry.world|~wiz.world
+||world^$doc,domain=~betterme.world|~bevisioneers.world|~bk.world|~boo.world|~calckey.world|~camhub.world|~edgecdn.world|~heated.world|~ift.world|~juice.world|~lemmings.world|~lemmy.world|~mastodon.world|~maxwellcat.world|~meming.world|~mnetplus.world|~mnr.world|~reasonstobecheerful.world|~shitposter.world|~tokki.world|~unidays.world|~userstyles.world|~welocal.world|~wetdry.world|~wiz.world
 ||wtf^$doc,domain=~akko.wtf|~bgp.wtf|~cyber.wtf|~e-mail.wtf|~fx.wtf|~ip.wtf|~jascha.wtf|~jsdate.wtf|~lemmy.wtf|~myip.wtf|~tigress.wtf|~wxx.wtf|~xo.wtf
 ||xin^$doc
 ||xx.kg^$doc
@@ -33078,9 +33078,9 @@ $removeparam=pp,domain=youtube.com|youtu.be
 ! ===== Fanboy Cookie Monster =====
 ! Source: https://fanboy.co.nz/fanboy-cookiemonster.txt
 ! Upstream project/licence: https://creativecommons.org/licenses/by/3.0/
-! Upstream Checksum: uHQFoxnJ+MJtIa4cBFqjlQ
+! Upstream Checksum: YgWqfsIoLEsyQcASsZvokA
 ! Upstream Title: Easylist Cookie List
-! Upstream Last modified: 2026-12-04 09:00 UTC
+! Upstream Last modified: 2026-12-05 04:35 UTC
 ! Upstream Expires: 9 days (update frequency)
 ! License: http://creativecommons.org/licenses/by/3.0/
 ! Please report any unblocked content or problems by email or in our forums
@@ -33165,7 +33165,6 @@ $removeparam=pp,domain=youtube.com|youtu.be
 ! cookiepro.com specifics
 ! fundingchoicesmessages (consents)
 ! easylist_cookie_specific_hide.txt
-anv.to,demilked.com,runtimewire.com##[aria-label="Cookie notice"]
 ! history.com
 ! Interest-Based Ads Notice
 !
@@ -33543,7 +33542,6 @@ anv.to,demilked.com,runtimewire.com##[aria-label="Cookie notice"]
 !! .bottom-5
 !! .bottom-8
 !! .bottom-4
-airlineratings.com,annuaire-du-ecommerce.com,appnetica.com,blog.smithsecurity.biz,bodegacatsofnewyork.com,boo.world,brightwork.com,browser-use.com,canyouhack.org,convex.dev,desenio.se,docs.earthly.dev,downornot.net,foodhubforbusiness.com,freetv.tv,getmerlin.in,gitverse.ru,gpupartner.com,herzindagi.com,justo.ca,letsdatascience.com,liquid.ai,media.halvacard.ru,moises.ai,my.openbb.co,progorod62.ru,promobit.com.br,pump.fun,remnote.com,shuttle.rs,sllm.cloud,snead.app,thinglink.com,topisrael.co.il,trychatgpt.ru,urlcast.io,zerofox.com##.bottom-4
 !! .bottom-40
 !! .bottom-3
 !! .bottom-12
